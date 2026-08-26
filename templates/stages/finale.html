@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Stop 9 — The Butler Did It{% endblock %}
+{% block content %}
+<div class="dossier">
+  <div class="dossier-tab"><span>Stop {{ stage_number }} / {{ total_stages }}</span><span class="tag">{{ stage.location }}</span></div>
+  <div class="dossier-body">
+    <span class="location-badge">🏠 Back Home</span>
+    <h1 class="stage-title">It Was the Butler</h1>
+    <div class="story">
+      <p>
+        The singed files spell it out plainly: relay logs, flight manifests,
+        and a rather damning receipt for "1x military-grade drone access,
+        cash only" — all traced back to the palace's own butler. The
+        "posh Englishman" from Rome. The uniform from the café TV. All of it.
+      </p>
+      <p>
+        Confronted in the palace kitchen, he doesn't even try to run. He just
+        sighs, sets down a silver tray, and hands you a bottle.
+      </p>
+      <div class="aside">
+        Butler, deeply unbothered: “A real <em>bo'ol o' wo'er</em>, this time.
+        You'll want it. And — for what it's worth — nothing personal. Just
+        business.”
+      </div>
+      <p>
+        S.T.A.R.K. Agency takes it from here. You fly home with the one thing
+        that actually matters right now: a full bottle of water and a very
+        long flight to think about how weird this week was.
+      </p>
+      <p>
+        Back at the smoking ruins of your living room, you pour it over the
+        last embers. Fire out. Case closed.
+      </p>
+      <p>
+        Stamped across the final case file:
+        <strong>STARK{{ '{' }}IT_WAS_THE_BUTLER{{ '}' }}</strong>
+      </p>
+    </div>
+    <hr class="divider">
+    {% include "_flag_panel.html" %}
+  </div>
+</div>
+{% endblock %}

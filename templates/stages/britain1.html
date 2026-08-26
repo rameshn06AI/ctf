@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Stop 2 — Heathrow Landing{% endblock %}
+{% block content %}
+<div class="dossier">
+  <div class="dossier-tab"><span>Stop {{ stage_number }} / {{ total_stages }}</span><span class="tag">{{ stage.location }}</span></div>
+  <div class="dossier-body">
+    <span class="location-badge">🇬🇧 Britain</span>
+    <h1 class="stage-title">Jolly Good Lead</h1>
+    <div class="story">
+      <p>
+        Customs barely looks up. Apparently "chasing a drone hacker" is a normal
+        enough reason to travel with no luggage. A contact from the agency's
+        London desk meets you at arrivals holding a sign that just says
+        <strong>"AGENT."</strong> Subtle.
+      </p>
+      <p>
+        She hands you a tracking ping pulled from the drone's last known relay —
+        bounced through three countries before it went dark. First hop: a server
+        farm outside Cairo.
+      </p>
+      <div class="aside">
+        “Whoever did this really likes making you work for it. Airport coffee's
+        terrible, by the way. Don't.”
+      </div>
+      <p>
+        Scribbled on the back of the printout, next to a coffee ring:
+        <strong>STARK{{ '{' }}JOLLY_GOOD_LEAD{{ '}' }}</strong>
+      </p>
+      <p>Next stop: Egypt.</p>
+    </div>
+    <hr class="divider">
+    {% include "_flag_panel.html" %}
+  </div>
+</div>
+{% endblock %}

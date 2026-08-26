@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block title %}Stop 4 — Roman Rooftops{% endblock %}
+{% block content %}
+<div class="dossier">
+  <div class="dossier-tab"><span>Stop {{ stage_number }} / {{ total_stages }}</span><span class="tag">{{ stage.location }}</span></div>
+  <div class="dossier-body">
+    <span class="location-badge">🇮🇹 Italy</span>
+    <h1 class="stage-title">Colosseum Tip</h1>
+    <div class="story">
+      <p>
+        You chase the relay's next hop to Rome, where it dead-ends at a WiFi
+        router zip-tied to a scaffold overlooking the Colosseum. Someone's
+        been squatting a tourist hotspot to bounce traffic through half of
+        Europe.
+      </p>
+      <p>
+        A local street performer dressed as a gladiator — who is, inexplicably,
+        also running a very good side hustle in cybersecurity gossip — tells
+        you a "posh Englishman" was seen arguing with the router two nights
+        ago about "signal strength" before storming off toward the train
+        station. Paris-bound, apparently.
+      </p>
+      <div class="aside">
+        Gladiator, unprompted: “He also complained about the coffee here.
+        Rude, if you ask me.”
+      </div>
+      <p>
+        Taped under the router, on a torn ticket stub:
+        <strong>STARK{{ '{' }}COLOSSEUM_TIP{{ '}' }}</strong>
+      </p>
+      <p>Onward to Paris.</p>
+    </div>
+    <hr class="divider">
+    {% include "_flag_panel.html" %}
+  </div>
+</div>
+{% endblock %}

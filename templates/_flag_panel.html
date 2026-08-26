@@ -1,0 +1,16 @@
+{% if already_solved %}
+  <div class="solved-banner">✔ Flag captured — this stop is closed out.</div>
+  {% set idx = stages.index(stage) if stage in stages else -1 %}
+  <div class="next-link">
+    {% if stage.key == stages[-1].key %}
+      <a class="btn" href="{{ url_for('win') }}">See the debrief →</a>
+    {% else %}
+      <a class="btn" href="{{ url_for('stage', key=stages[stages.index(stage) + 1].key) }}">Next stop →</a>
+    {% endif %}
+  </div>
+{% else %}
+  <form class="flag-form" method="post">
+    <input class="flag-input" type="text" name="flag" placeholder="STARK{...}" autocomplete="off" autofocus>
+    <button class="btn" type="submit">Submit Flag</button>
+  </form>
+{% endif %}

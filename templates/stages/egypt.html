@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Stop 3 — Cairo Trail{% endblock %}
+{% block content %}
+<div class="dossier">
+  <div class="dossier-tab"><span>Stop {{ stage_number }} / {{ total_stages }}</span><span class="tag">{{ stage.location }}</span></div>
+  <div class="dossier-body">
+    <span class="location-badge">🇪🇬 Egypt</span>
+    <h1 class="stage-title">Sands of a Clue</h1>
+    <div class="story">
+      <p>
+        The "server farm" turns out to be three suspiciously new satellite
+        dishes bolted to the roof of a spice shop. The owner swears he just
+        rents roof space to "a nice British man who pays in cash and never
+        smiles."
+      </p>
+      <p>
+        Inside the shop's back office, buried under sacks of cumin, is a
+        laptop still logged into a relay dashboard — mid-way through wiping
+        its own logs. You yank the cable before it finishes.
+      </p>
+      <div class="aside">
+        Recovered log fragment: <em>"...reroute through Rome before Paris...
+        client insists on the scenic route, God knows why..."</em>
+      </div>
+      <p>
+        Pinned to the terminal with a thumbtack:
+        <strong>STARK{{ '{' }}SANDS_OF_A_CLUE{{ '}' }}</strong>
+      </p>
+      <p>Rome's next.</p>
+    </div>
+    <hr class="divider">
+    {% include "_flag_panel.html" %}
+  </div>
+</div>
+{% endblock %}

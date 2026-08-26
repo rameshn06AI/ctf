@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Stop 8 — Wine Sanctuary{% endblock %}
+{% block content %}
+<div class="dossier">
+  <div class="dossier-tab"><span>Stop {{ stage_number }} / {{ total_stages }}</span><span class="tag">{{ stage.location }}</span></div>
+  <div class="dossier-body">
+    <span class="location-badge">🍷 The Cellar</span>
+    <h1 class="stage-title">Trapdoor Unlocked</h1>
+    <div class="story">
+      <p>
+        The wine sanctuary smells like oak barrels and secrets. Carved into
+        the cellar wall, next to a suspiciously specific "DO NOT TOUCH" sign,
+        is a poem:
+      </p>
+
+      <div class="aside" style="font-style: normal; line-height:1.9;">
+        <em>What could flowers are green mean?</em><br>
+        Roses are red, or so they say —<br>
+        but paint them wrong and hide away.<br>
+        Petals lie. The stem knows best.<br>
+        Down where roots don't dare to rest.<br>
+        Only here the truth stays clean:<br>
+        <strong>Open</strong> what the wall has seen.
+      </div>
+
+      <p>
+        You read it twice, get absolutely nowhere, and just start pressing
+        bricks. One gives way — a <strong>trapdoor</strong> creaks open in the
+        floor. Naturally, you also trip a wire on the way down, and
+        somewhere above ground a very quiet alarm starts blinking.
+      </p>
+
+      <p>
+        Panicking, you sprint back outside and steal a
+        <em>bo'ol o' wa'er</em> from a street vendor, yelling
+        "<strong>THE STARK AGENCY WILL PAY FOR IT</strong>" over your
+        shoulder, and dive back down to douse a small electrical fire the
+        tripwire started.
+      </p>
+
+      <div class="aside">
+        Bad news: it was a <em>bo'ol o' no'ing</em>. Empty. You run back out,
+        steal a <strong>second</strong> bottle, and this time it's actually
+        full. Fire out. Crisis, barely, averted.
+      </div>
+
+      <p>
+        Under the last surviving folder in the trapdoor room, singed at the
+        edges but readable:
+        <strong>STARK{{ '{' }}TRAPDOOR_UNLOCKED{{ '}' }}</strong>
+      </p>
+      <p>The files name a name. Head home.</p>
+    </div>
+    <hr class="divider">
+    {% include "_flag_panel.html" %}
+  </div>
+</div>
+{% endblock %}

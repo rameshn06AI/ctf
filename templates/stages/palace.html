@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Stop 6 — Royal Palace Infiltration{% endblock %}
+{% block content %}
+<div class="dossier">
+  <div class="dossier-tab"><span>Stop {{ stage_number }} / {{ total_stages }}</span><span class="tag">{{ stage.location }}</span></div>
+  <div class="dossier-body">
+    <span class="location-badge">🇬🇧 Britain</span>
+    <h1 class="stage-title">Crown-Level Access</h1>
+    <div class="story">
+      <p>
+        S.T.A.R.K. does not, technically, have clearance to enter the royal
+        palace. You go anyway, in a borrowed catering uniform two sizes too
+        big, holding a tray of appetizers you have never seen before and
+        will not be eating.
+      </p>
+      <p>
+        Nobody stops a person who looks confident and is carrying food.
+        You slip past the garden gala, past a guard debating football scores,
+        and in through a side door marked <em>"Staff Only — Tech Wing."</em>
+      </p>
+      <div class="aside">
+        Overheard from a guard: “Honestly, if you walk like you're allowed
+        to be somewhere, you usually are.”
+      </div>
+      <p>
+        Stuck to the inside of the service door with a wine cork:
+        <strong>STARK{{ '{' }}CROWN_LEVEL_ACCESS{{ '}' }}</strong>
+      </p>
+      <p>The tech room is just ahead.</p>
+    </div>
+    <hr class="divider">
+    {% include "_flag_panel.html" %}
+  </div>
+</div>
+{% endblock %}

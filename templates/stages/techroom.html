@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}Stop 7 — The Shredder{% endblock %}
+{% block content %}
+<div class="dossier">
+  <div class="dossier-tab"><span>Stop {{ stage_number }} / {{ total_stages }}</span><span class="tag">{{ stage.location }}</span></div>
+  <div class="dossier-body">
+    <span class="location-badge">🏰 Palace Tech Room</span>
+    <h1 class="stage-title">Pieced Together</h1>
+    <div class="story">
+      <p>
+        The tech room is exactly what you'd expect for a palace hiding a
+        rogue hacker: too many monitors, one very expensive espresso machine,
+        and — for absolutely no professional reason — a paper shredder that's
+        clearly been used recently.
+      </p>
+      <p>
+        You empty the bin onto the desk. Dozens of ribboned strips of paper.
+        Most of it is meaningless. A few strips, though, line up if you
+        squint.
+      </p>
+
+      <div class="strip-row">
+        <span class="strip" style="--r:-3deg;">...meet at the wine</span>
+        <span class="strip" style="--r:2deg;">sanctuary. Password</span>
+        <span class="strip" style="--r:-1.5deg;">hidden in the poem</span>
+        <span class="strip" style="--r:3deg;">on the cellar wall...</span>
+      </div>
+
+      <div class="aside">
+        Whoever shredded this really should have used a cross-cut shredder.
+        Amateur hour.
+      </div>
+      <p>
+        Reassembled, one strip has a flag scrawled on the back:
+        <strong>STARK{{ '{' }}PIECED_TOGETHER{{ '}' }}</strong>
+      </p>
+      <p>Down to the wine sanctuary.</p>
+    </div>
+    <hr class="divider">
+    {% include "_flag_panel.html" %}
+  </div>
+</div>
+{% endblock %}

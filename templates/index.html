@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}S.T.A.R.K. Agency — Case Open{% endblock %}
+{% block content %}
+<div class="hero">
+  <div class="hero-flame">🔥</div>
+  <h1>Your House Is On Fire.</h1>
+  <p class="tagline">
+    A drone strike just leveled your living room. S.T.A.R.K. Agency wants the hacker
+    found — and made to remember why nobody messes with the Stark Agency.
+    Nine stops, one case file, zero patience for another cold trail.
+  </p>
+  <div class="file-stamp">CASE FILE // OPEN</div>
+  <div>
+    <a class="btn" href="{{ url_for('stage', key=stages[0].key) }}">Open the Case File →</a>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="dossier">
+  <div class="dossier-tab"><span>Route Overview</span><span class="tag">{{ solved|length }}/{{ total_stages }} cleared</span></div>
+  <div class="dossier-body">
+    <div class="evidence-grid">
+      {% for s in stages %}
+      <div class="evidence-card">
+        <div style="font-size:1.4rem; margin-bottom:6px;">
+          {{ '✔️' if s.key in solved else (loop.index) }}
+        </div>
+        {{ s.location }}
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}

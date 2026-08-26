@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Stop 1 — S.T.A.R.K. Briefing{% endblock %}
+{% block content %}
+<div class="dossier">
+  <div class="dossier-tab"><span>Stop {{ stage_number }} / {{ total_stages }}</span><span class="tag">{{ stage.location }}</span></div>
+  <div class="dossier-body">
+    <span class="location-badge">🇺🇸 America</span>
+    <h1 class="stage-title">The House Was Fine Ten Minutes Ago</h1>
+    <div class="story">
+      <p>
+        You wake up to smoke, not an alarm clock. By the time you're on the lawn in
+        yesterday's socks, your living room is a bonfire and the sky still has the
+        faint contrail of whatever just hit it. A <strong>drone strike</strong>. On your house.
+        On a Tuesday.
+      </p>
+      <p>
+        A black SUV is already at the curb — <strong>S.T.A.R.K. Agency</strong> doesn't
+        do slow response times. Inside, a man who introduces himself only as
+        <strong>Mr. Stark</strong> slides a case file across the table.
+      </p>
+      <div class="aside">
+        “Someone hacked a military drone to torch a private residence. That's not
+        a prank, that's a message. Find them. Make them <em>remember</em> — nobody
+        messes with the Stark Agency.”
+      </div>
+      <p>
+        Stapled to the inside cover is a single burnt scrap of paper with a
+        handwritten note, half scorched but still legible:
+      </p>
+      <p style="font-family: var(--font-display); font-size:1.1rem; color: var(--accent);">
+        “First flight leaves in an hour. Flag: <strong>STARK{{ '{' }}FIRE_STARTS_HERE{{ '}' }}</strong>”
+      </p>
+      <p>The trail starts across the Atlantic.</p>
+    </div>
+    <hr class="divider">
+    {% include "_flag_panel.html" %}
+  </div>
+</div>
+{% endblock %}

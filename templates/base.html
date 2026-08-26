@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}S.T.A.R.K. Agency{% endblock %}</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="{{ url_for('index') }}">
+      <span class="brand-mark">S.T.A.R.K.</span>
+      <span class="brand-sub">Security · Tactics · Reconnaissance · Kernel</span>
+    </a>
+    <a class="reset-link" href="{{ url_for('reset') }}" onclick="return confirm('Wipe your case file and start over?');">Wipe case file</a>
+  </header>
+
+  {% if stages %}
+  <nav class="route" aria-label="Mission progress">
+    <div class="route-track">
+      {% for s in stages %}
+        {% set done = s.key in solved %}
+        {% set current = stage is defined and stage.key == s.key %}
+        <div class="route-stop {{ 'done' if done else '' }} {{ 'current' if current else '' }}">
+          <span class="route-dot">{{ '✔' if done else loop.index }}</span>
+          <span class="route-label">{{ s.location }}</span>
+        </div>
+      {% endfor %}
+    </div>
+    <div class="route-progress">
+      <div class="route-progress-fill" style="width: {{ (solved|length / total_stages * 100)|round(1) }}%"></div>
+    </div>
+  </nav>
+  {% endif %}
+
+  <main class="content">
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="flash-stack">
+          {% for category, message in messages %}
+            <div class="flash flash-{{ category }}">{{ message }}</div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <p>S.T.A.R.K. Agency — “Never mess with the Stark Agency.”</p>
+  </footer>
+</body>
+</html>

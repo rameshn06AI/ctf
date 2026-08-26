@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Case Closed — S.T.A.R.K. Agency{% endblock %}
+{% block content %}
+<div class="win-wrap">
+  <div class="win-emoji">🎉🧯</div>
+  <h1>Case Closed.</h1>
+  <p class="tagline">
+    Fire's out, the butler's in custody, and Mr. Stark almost smiled about it.
+    Nine stops, one very confusing snack break, zero regrets about the baguette.
+  </p>
+  <div class="file-stamp" style="border-color: var(--ok); color: var(--ok);">CASE FILE // CLOSED</div>
+  <p style="color: var(--text-dim); font-size: 0.85rem;">
+    Never mess with the Stark Agency.
+  </p>
+  <div style="margin-top: 24px;">
+    <a class="btn btn-ghost" href="{{ url_for('reset') }}" onclick="return confirm('Wipe your case file and start a fresh run?');">Run it back</a>
+  </div>
+</div>
+{% endblock %}

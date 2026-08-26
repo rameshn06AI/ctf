@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}Stop 5 — Baguette Break{% endblock %}
+{% block content %}
+<div class="dossier">
+  <div class="dossier-tab"><span>Stop {{ stage_number }} / {{ total_stages }}</span><span class="tag">{{ stage.location }}</span></div>
+  <div class="dossier-body">
+    <span class="location-badge">🇫🇷 Paris</span>
+    <h1 class="stage-title">Crumbs of Truth</h1>
+    <div class="story">
+      <p>
+        You've been awake for nearly two days, running on airport pretzels and
+        spite. So when you land in Paris, the case can wait <em>ninety seconds</em>
+        for a baguette. This is non-negotiable. Even Mr. Stark, on the phone,
+        agrees: "Fine. Eat. But chew fast."
+      </p>
+      <p>
+        Snack break achieved, crumbs everywhere, you spot it: the same
+        "posh Englishman" from the Rome tip, on a café TV in the background of
+        a live news segment about a royal garden gala back in London. He's
+        wearing a uniform. Palace staff.
+      </p>
+      <div class="aside">
+        Somewhere between bites: “Wait — go back — pause it — that's a
+        <strong>palace butler's uniform.</strong>”
+      </div>
+      <p>
+        Written on the paper bag the baguette came in:
+        <strong>STARK{{ '{' }}CRUMBS_OF_TRUTH{{ '}' }}</strong>
+      </p>
+      <p>Back to Britain. For real this time.</p>
+    </div>
+    <hr class="divider">
+    {% include "_flag_panel.html" %}
+  </div>
+</div>
+{% endblock %}
